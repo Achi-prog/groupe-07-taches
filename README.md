@@ -23,3 +23,5 @@ Application web permettant de gérer une liste de tâches.
 - Ajouter une tâche
 - Barrer une tâche terminée
 - Compter les tâches restantes
+## Auteur
+Projet réalisé dans le cadre du TP Git et GitHub.
