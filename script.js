@@ -27,3 +27,4 @@ function ajouterTache() {
 }
 
 bouton.addEventListener("click", ajouterTache);
+// Fin du script de gestion des tâches
